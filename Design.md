@@ -1,4 +1,5 @@
-### Extending the pokedex to add, update, and delete pokemon cards we would need to add these endpoints to the grid controller
+### Extending functionality
+To add, update, and delete pokemon cards tothe grid we would need to add these endpoints to the grid controller
 
 ```
 Add
@@ -19,7 +20,7 @@ Request uri: /grid/:id
 Notes: if we would like to handle different sets of grids in the future we would use the uri /grids/:id/grid/[:id]
 
 
-### To extend it where a user can store multiple decks we would add a deck controller with the following endpoints
+To extend it where a user can store multiple decks we would add a deck controller with the following endpoints
 
 ```
 Add
