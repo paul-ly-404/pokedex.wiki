@@ -60,7 +60,7 @@ We can host images anywhere on the cloud (eg. s3 buckets) and throw a cdn in fro
 
 
 ## Metrics
-We can capture user metrics by using tools such as pendo or mixpanel. Some important metrics can include: card added (successfully, error - deck full), card removed, deck saved.
+We can capture user metrics by using tools such as pendo or mixpanel. Some important metrics can include: card added (successfully, error - deck full), card removed, deck saved. It is best to consult with the product team to see what they want captured.
 
 We can also monitor resource usage, performance, and errors by using tools such as datadog or new relic to gauge the health of our apps.
 
