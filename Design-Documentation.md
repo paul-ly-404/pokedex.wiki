@@ -17,7 +17,6 @@ Request type: DELETE
 Request uri: /grid/:id
 ```
 
-
 To extend it where a user can store multiple decks (to toggle) we would add a deck controller with the following endpoints
 
 ```
