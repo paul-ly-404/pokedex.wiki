@@ -17,12 +17,18 @@ Request type: DELETE
 Request uri: /grid/:id
 ```
 
-Notes: if we would like to handle different sets of grids in the future we would use the uri /grids/:id/grid/[:id]
 
-
-To extend it where a user can store multiple decks we would add a deck controller with the following endpoints
+To extend it where a user can store multiple decks (to toggle) we would add a deck controller with the following endpoints
 
 ```
+Get current deck
+Request type: GET
+Request uri: /deck
+
+Get specific deck
+Request type: GET
+Request uri: /deck/:id
+
 Add
 Request type: POST
 Request uri: /deck
@@ -69,10 +75,15 @@ Using docker or kubernetes containers to virtualize our app or services will hel
 
 For things that need to be processed asynchronously, we can implement a job queue to prevent users from having to wait for the process to finish if it is not needed immediately.  Using a message queue or background jobs can accomplish this.
 
+### Testing
+Using a testing framework such as jest, we can add unit testing on controllers and services, and add end to end tests. We should aim for a really high code coverage value close to 100%.
 
 ### Other considerations
 * Throttling the requests would be ideal. We can also monitor how long each request takes to improve on its performance
 * Use a UI component library to speed up development and look consistent throughout the app
+* Using swagger, it can help us design, build, document our restful apis, and let us know if we need to handle specific http codes
+* Use a key vault to store app configs
 * Use a CSS preprocessor like SASS to better organize the CSS
 * Use a linter to keep code uniform across all developers
 * As a team, agree on code syntaxes to reduce code review comments
+
